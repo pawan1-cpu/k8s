@@ -1,0 +1,18 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: nginx-cluster
+
+nodes :
+  - role: control-plane
+    image: kindest/node:v1.35.0
+    extraPortMappings:
+      -    containerPort: 50
+           hostPort: 50
+           protocol: TCP
+      
+  - role: worker
+    image: kindest/node:v1.35.0
+
+  - role: worker
+    image: kindest/node:v1.35.0
+

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: online-pd
+  namespace: onlineshop-namespace
+  labels:
+    app: online-shop
+
+spec:
+  containers:
+    - name: onlineshop
+      image: bhusap2/onlineshop:latest
+      ports:
+        - containerPort: 5173

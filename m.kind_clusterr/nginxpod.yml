@@ -1,0 +1,13 @@
+kind: Pod
+apiVersion: v1
+
+metadata:
+   name: nginx-pd
+   namespace: nginx-ns
+   labels: nginx
+spec: 
+    containers:
+      - name: nginx
+        image: nginx:1.14.2
+        ports:
+          - containerPort: 80

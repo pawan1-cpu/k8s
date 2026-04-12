@@ -1,0 +1,83 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-html
+  namespace: nginx-ns
+
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <title>NGINX on Kubernetes</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <style>
+        body {
+          margin: 0;
+          font-family: Arial, sans-serif;
+          background: linear-gradient(135deg, #1e3c72, #2a5298);
+          color: #fff;
+          text-align: center;
+        }
+
+        .container {
+          margin-top: 100px;
+        }
+
+        h1 {
+          font-size: 48px;
+          margin-bottom: 10px;
+        }
+
+        p {
+          font-size: 20px;
+          opacity: 0.9;
+        }
+
+        .card {
+          background: rgba(255, 255, 255, 0.1);
+          margin: 40px auto;
+          padding: 20px;
+          border-radius: 10px;
+          width: 300px;
+          backdrop-filter: blur(10px);
+        }
+
+        .footer {
+          margin-top: 50px;
+          font-size: 14px;
+          opacity: 0.7;
+        }
+
+        .badge {
+          display: inline-block;
+          background: #00c853;
+          padding: 5px 10px;
+          border-radius: 5px;
+          margin-top: 10px;
+          font-size: 14px;
+        }
+      </style>
+    </head>
+
+    <body>
+      <div class="container">
+        <h1>🚀 NGINX on Kubernetes</h1>
+        <p>Your application is running successfully!</p>
+
+        <div class="card">
+          <h3>Deployment Info</h3>
+          <p>Pod: Running</p>
+          <p>Service: Active</p>
+          <p>Namespace: nginx-ns</p>
+          <div class="badge">Healthy</div>
+        </div>
+
+        <div class="footer">
+          Managed via Kubernetes | DevOps Ready ⚡
+        </div>
+      </div>
+    </body>
+    </html>
